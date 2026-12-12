@@ -29,7 +29,7 @@ Ve a la sección **Releases** del repositorio y descarga el archivo de tu plataf
 
 | Plataforma | Archivo | Cómo usarlo |
 |---|---|---|
-| **Android** | `PES-EDITOR-CAM_vX.Y.Z_Android.apk` | Ábrelo en el teléfono y acepta **instalar apps desconocidas**. Es una APK de depuración, firmada con clave de prueba, para uso personal. Los archivos se guardan en `Documentos/PES_CAM`; si Android lo impide, se abre el menú de compartir (ya no se usa `Android/data`). La exportación en *Carpeta sin comprimir* también escribe en esas rutas. |
+| **Android** | `PES-EDITOR-CAM_vX.Y.Z_Android.apk` | Ábrelo en el teléfono y acepta **instalar apps desconocidas**. Es una APK de depuración, firmada con clave de prueba, para uso personal. Los archivos se guardan en `Documentos/PES_CAM`; si Android lo impide, se usa `Android/data/com.pes.editorcam/files/PES_CAM` y, como último recurso, se abre el menú de compartir. La exportación en *Carpeta sin comprimir* también escribe en esas rutas. |
 | **Windows** | `PES-EDITOR-CAM_vX.Y.Z_Windows.exe` | Portable: haz doble clic, no se instala. SmartScreen puede avisar porque el archivo no está firmado: **Más información → Ejecutar de todas formas**. |
 
 
